@@ -1,0 +1,187 @@
+{
+    "deliveries": [
+        {
+            "id": "1",
+            "customer": "Alice",
+            "product": "Phone",
+            "scheduled_date": "2025-09-01",
+            "time_slot": "09:00"
+        },
+        {
+            "id": "2",
+            "customer": "Bob",
+            "product": "Laptop",
+            "scheduled_date": "2025-09-02",
+            "time_slot": "10:00"
+        },
+        {
+            "id": "3",
+            "customer": "Charlie",
+            "product": "Tablet",
+            "scheduled_date": "2025-09-03",
+            "time_slot": "11:00"
+        },
+        {
+            "id": "4",
+            "customer": "Dave",
+            "product": "Camera",
+            "scheduled_date": "2025-09-04",
+            "time_slot": "12:00"
+        },
+        {
+            "id": "5",
+            "customer": "Eve",
+            "product": "Smartwatch",
+            "scheduled_date": "2025-09-05",
+            "time_slot": "13:00"
+        },
+        {
+            "id": "6",
+            "customer": "Frank",
+            "product": "Headphones",
+            "scheduled_date": "2025-09-06",
+            "time_slot": "14:00"
+        },
+        {
+            "id": "7",
+            "customer": "Grace",
+            "product": "Speaker",
+            "scheduled_date": "2025-09-07",
+            "time_slot": "15:00"
+        },
+        {
+            "id": "8",
+            "customer": "Hank",
+            "product": "Monitor",
+            "scheduled_date": "2025-09-08",
+            "time_slot": "16:00"
+        },
+        {
+            "id": "9",
+            "customer": "Ivy",
+            "product": "Keyboard",
+            "scheduled_date": "2025-09-09",
+            "time_slot": "17:00"
+        },
+        {
+            "id": "10",
+            "customer": "Jack",
+            "product": "Mouse",
+            "scheduled_date": "2025-09-10",
+            "time_slot": "18:00"
+        },
+        {
+            "id": "11",
+            "customer": "Kate",
+            "product": "Router",
+            "scheduled_date": "2025-09-11",
+            "time_slot": "09:30"
+        },
+        {
+            "id": "12",
+            "customer": "Leo",
+            "product": "Printer",
+            "scheduled_date": "2025-09-12",
+            "time_slot": "10:30"
+        },
+        {
+            "id": "13",
+            "customer": "Mia",
+            "product": "Scanner",
+            "scheduled_date": "2025-09-13",
+            "time_slot": "11:30"
+        },
+        {
+            "id": "14",
+            "customer": "Nate",
+            "product": "Smartphone",
+            "scheduled_date": "2025-09-14",
+            "time_slot": "12:30"
+        },
+        {
+            "id": "15",
+            "customer": "Olivia",
+            "product": "Charger",
+            "scheduled_date": "2025-09-15",
+            "time_slot": "13:30"
+        },
+        {
+            "id": "16",
+            "customer": "Peter",
+            "product": "USB Cable",
+            "scheduled_date": "2025-09-16",
+            "time_slot": "14:30"
+        },
+        {
+            "id": "17",
+            "customer": "Quinn",
+            "product": "Power Bank",
+            "scheduled_date": "2025-09-17",
+            "time_slot": "15:30"
+        },
+        {
+            "id": "18",
+            "customer": "Rachel",
+            "product": "Webcam",
+            "scheduled_date": "2025-09-18",
+            "time_slot": "16:30"
+        },
+        {
+            "id": "19",
+            "customer": "Sam",
+            "product": "External HDD",
+            "scheduled_date": "2025-09-19",
+            "time_slot": "17:30"
+        },
+        {
+            "id": "20",
+            "customer": "Tina",
+            "product": "SSD",
+            "scheduled_date": "2025-09-20",
+            "time_slot": "18:30"
+        }
+    ],
+    "availability": {
+        "2025-09-01": [
+            "09:00",
+            "11:00",
+            "15:00"
+        ],
+        "2025-09-02": [
+            "10:00",
+            "14:00"
+        ],
+        "2025-09-03": [
+            "11:00",
+            "16:00"
+        ],
+        "2025-09-04": [
+            "12:00",
+            "15:30"
+        ],
+        "2025-09-05": [
+            "13:00",
+            "17:00"
+        ],
+        "2025-09-06": [
+            "14:00",
+            "16:30"
+        ],
+        "2025-09-07": [
+            "15:00",
+            "18:00"
+        ],
+        "2025-09-08": [
+            "16:00",
+            "19:00"
+        ],
+        "2025-09-09": [
+            "17:00",
+            "20:00"
+        ],
+        "2025-09-10": [
+            "18:00",
+            "21:00"
+        ]
+    }
+}
